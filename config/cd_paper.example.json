@@ -1,0 +1,14 @@
+{
+  "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "BNBUSDT", "ADAUSDT", "DOGEUSDT", "LTCUSDT", "LINKUSDT", "AVAXUSDT",
+              "BCHUSDT", "DOTUSDT", "ATOMUSDT", "NEARUSDT", "UNIUSDT", "AAVEUSDT", "XLMUSDT", "TRXUSDT", "FILUSDT", "ETCUSDT"],
+  "sleeves": {"C": 0.5, "D": 0.5},
+  "equity_usd": 10000,
+  "fee_rate": 0.001,
+  "slippage": 0.0005,
+  "max_daily_loss_pct": 5.0,
+  "state_path": "cd_paper_state.json",
+  "journal_path": "cd_paper_journal.jsonl",
+  "data_base_url": "https://data-api.binance.vision",
+  "run_delay_seconds": 20,
+  "research_enabled": false
+}
