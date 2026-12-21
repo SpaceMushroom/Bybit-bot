@@ -4,3 +4,5 @@ __pycache__/
 research_logs/
 *.egg-info/
 backtest_report.json
+cd_paper_state.json*
+cd_paper_journal.jsonl

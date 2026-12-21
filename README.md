@@ -18,6 +18,7 @@ closed trades ─► research_agent.record_trade_outcome (performance evaluation
 | `bot/coordinator.py` | COORDINATOR: signal → SHIELD → executor; consolidated research report; feeds outcomes back to research. |
 | `bot/execution.py` | Paper executor (simulated fills, fees, slippage). |
 | `bot/dashboard.py` | Dashboard with a dedicated Research section, read-only server on 127.0.0.1. |
+| `bot/hourly_cd.py`, `bot/cd_paper.py` | Strategies C and D (1h, long-only) and their hourly paper-trading runner. See `docs/CD_PAPER.md`. |
 | `backtest/` | Historical test of the pipeline with and without research. Results: `docs/BACKTEST_RESULTS.md`. |
 
 If research providers fail, the hook returns WARN with multiplier 1.0 and trading continues under SHIELD's own limits
@@ -25,10 +26,12 @@ If research providers fail, the hook returns WARN with multiplier 1.0 and tradin
 
 ```bash
 pip install -e .[test]
-pytest                                                   # 115 tests, offline
+pytest                                                   # 126 tests, offline
 python -m bot --config config/bot.example.json --once    # one research cycle, print bot + research status
 python -m bot --config config/bot.example.json           # research loop + dashboard on http://127.0.0.1:8788/
 python -m backtest.research_filter_backtest --data DIR   # DIR: Binance USDT-M 5m kline zips
+python -m bot.cd_paper --config config/cd_paper.example.json   # hourly C+D paper trading (Ctrl+C to stop)
+python -m backtest.cd_replay --data DIR                  # DIR: Binance spot 1h kline zips
 ```
 
 `bot/strategies.py` holds only an example EMA strategy. Plug the real strategy into `build_bot(cfg, strategy=...)`.
