@@ -1,0 +1,5 @@
+{"retCode":0,"retMsg":"OK","result":{"total":3,"list":[
+ {"title":"Delisting of ABCUSDT Perpetual Contract","description":"Bybit will delist the ABCUSDT perpetual contract.","type":{"title":"Delistings","key":"delistings"},"tags":["Derivatives"],"url":"https://announcements.bybit.com/en/article/delisting-of-abcusdt-perpetual-contract-blt1/","dateTimestamp":1797764400000,"startDateTimestamp":1797764400000,"endDateTimestamp":1798368000000,"publishTime":1797764400000},
+ {"title":"New Listing: XYZUSDT Perpetual Contract, with up to 25x leverage","description":"Bybit will launch XYZUSDT.","type":{"title":"New Listings","key":"new_crypto"},"tags":["Derivatives"],"url":"https://announcements.bybit.com/en/article/new-listing-xyzusdt-blt2/","dateTimestamp":1797760800000,"startDateTimestamp":1797778800000,"endDateTimestamp":1797778800000,"publishTime":1797760800000},
+ {"title":"Old maintenance notice","description":"","type":{"title":"Maintenance Updates","key":"maintenance_updates"},"tags":[],"url":"https://announcements.bybit.com/en/article/old-blt3/","dateTimestamp":1796040000000,"publishTime":1796040000000}
+]},"retExtInfo":{},"time":1797768000000}

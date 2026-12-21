@@ -1,0 +1,118 @@
+{
+  "research_enabled": true,
+  "risk_per_trade_usd": 1000,
+  "paper": {
+    "equity_usd": 10000,
+    "fee_rate": 0.00055,
+    "slippage": 0.0002
+  },
+  "shield": {
+    "max_position_usd": 1000,
+    "max_open_positions": 3,
+    "max_daily_loss_pct": 3.0,
+    "allowed_symbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT"
+    ]
+  },
+  "strategist": {
+    "drop_on_contradiction": true,
+    "contradiction_threshold": 1.0
+  },
+  "research": {
+    "tracked_assets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "XRP",
+      "DOGE"
+    ],
+    "tradable_pairs": null,
+    "cycle_interval_seconds": 120,
+    "log_dir": "research_logs",
+    "measure_reactions": true,
+    "providers": {
+      "bybit_announcements": {
+        "enabled": true
+      },
+      "rss": [
+        {
+          "name": "fed_press",
+          "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+          "source_name": "Federal Reserve",
+          "source_type": "OFFICIAL_GOVERNMENT",
+          "kind": "MACRO",
+          "category": "MACRO"
+        },
+        {
+          "name": "sec_press",
+          "url": "https://www.sec.gov/news/pressreleases.rss",
+          "source_name": "U.S. SEC",
+          "source_type": "OFFICIAL_GOVERNMENT",
+          "category": "REGULATORY"
+        },
+        {
+          "name": "ethereum_blog",
+          "url": "https://blog.ethereum.org/feed.xml",
+          "source_name": "Ethereum Foundation",
+          "source_type": "OFFICIAL_PROJECT",
+          "assets": [
+            "ETH"
+          ]
+        },
+        {
+          "name": "coindesk",
+          "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+          "source_name": "CoinDesk",
+          "source_type": "MAJOR_NEWS"
+        }
+      ],
+      "cryptopanic": {
+        "enabled": false,
+        "token_env": "CRYPTOPANIC_TOKEN"
+      },
+      "coingecko": {
+        "enabled": true,
+        "key_env": "COINGECKO_DEMO_KEY"
+      },
+      "coinmarketcap": {
+        "enabled": false,
+        "key_env": "CMC_API_KEY"
+      },
+      "alternative_me": {
+        "enabled": true
+      },
+      "glassnode": {
+        "enabled": false,
+        "key_env": "GLASSNODE_API_KEY"
+      },
+      "reddit": {
+        "enabled": false,
+        "token_env": "REDDIT_OAUTH_TOKEN",
+        "subreddits": [
+          "CryptoCurrency",
+          "Bitcoin"
+        ]
+      },
+      "x": {
+        "enabled": false,
+        "token_env": "X_BEARER_TOKEN"
+      },
+      "macro_calendar": {
+        "path": "config/macro_calendar.json"
+      },
+      "token_unlocks": {
+        "path": "config/token_unlocks.json"
+      }
+    },
+    "risk": {
+      "enabled": true,
+      "macro_window_before_minutes": 15,
+      "macro_window_after_minutes": 30,
+      "macro_action": "BLOCK_NEW_ENTRIES",
+      "token_unlock_action": "WARN",
+      "research_unavailable_action": "WARN"
+    }
+  }
+}

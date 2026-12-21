@@ -1,0 +1,5 @@
+{"count":3,"next":null,"previous":null,"results":[
+ {"kind":"news","title":"SEC approves spot Solana ETF applications","published_at":"2026-12-20T11:40:00Z","url":"https://cryptopanic.com/news/1/SEC-approves","original_url":"https://www.coindesk.com/policy/2026/12/20/sec-approves-spot-solana-etf","source":{"title":"CoinDesk","region":"en","domain":"coindesk.com"},"currencies":[{"code":"SOL","title":"Solana"}],"votes":{"positive":10,"negative":1}},
+ {"kind":"news","title":"Rumor: exchange could list new memecoin","published_at":"2026-12-20T11:30:00Z","url":"https://cryptopanic.com/news/2/rumor","source":{"title":"Some Blog","domain":"someblog.xyz"},"currencies":[]},
+ {"kind":"media","title":"Video: BTC to the moon","published_at":"2026-12-20T11:20:00Z","url":"https://cryptopanic.com/news/3/video","source":{"title":"YouTube","domain":"youtube.com"},"currencies":[{"code":"BTC"}]}
+]}
